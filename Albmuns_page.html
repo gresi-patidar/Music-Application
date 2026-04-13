@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albumns page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="albumns_page.css" />
+</head>
+
+<body class="bg-black">
+  <header class="bg-black fixed-top p-2">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-5">
+        <div>
+          <img src="c:\users\dell\Desktop\Img_project\sangeet-logo.png" class="main-logo" />
+        </div>
+        <div>
+          <input type="text" placeholder=" Search Music , Albumns..." class="p-1 rounded-pill header_searchbar border-secondary" />
+          <label></label>
+        </div>
+      </div>
+      <div class="d-flex align-items-center gap-4">
+        <a href="primium_1.html" class="a_head">Premium </a>
+        <div class="vr VR_line"></div>
+        <a href="SignUP_page.html">
+          <button type="button" class="header_btn1 rounded-pill text-white p-1">
+            Sign Up
+          </button>
+        </a>
+        <a href="login_page.html">
+          <button type="button" class="header_btn2 rounded-pill text-white p-1">
+            LogIn
+          </button>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="row m-0 p-0 mt-5">
+              <!-- Sidebar -->
+  <div class="sidebar col-2 bg-black">
+    <nav>
+      <a href="home_page_final.html" class="active mt-2"><i class="fas fa-home "></i> Home</a>
+      <a href="#"><i class="fas fa-music"></i> Browse Music</a>
+      <a href="myplaylist.html"><i class="fas fa-list"></i> My Playlist</a> 
+      <a href="my_favoraite.html"><i class="fas fa-heart"></i> Favourite Songs</a>
+      <a href="profile_page1.html"><i class="fas fa-user"></i> Profile</a>
+      <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+      <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </nav>
+      <div class="now-playing mt-2 text-white rounded-3">
+      <strong>Now Playing:</strong><br>
+      🎶 Lofi Chill Beats
+    </div>
+  </div>
+
+    <section class="col-10  section_right_colums_main">
+   <div class="div_section1  d-flex  align-items-center ">
+          <div class="d-flex align-items-center gap-4 ms-4">
+          <div>
+            <a href="home_page_final.html">
+              <button
+                type="button"
+                class="rounded-pill text-white p-1 btn1_section1 btn_sec_comman"
+              >
+                All
+              </button>
+            </a>
+          </div>
+          <div>
+            <a href="Albmuns_page.html">
+              <button
+                type="button"
+                class="rounded-pill  text-white p-1 btn2_section1 btn_sec_comman"
+              >
+                Albumns
+              </button>
+            </a>
+          </div>
+          <div>
+            <a href="Artist_page.html">
+              <button
+                type="button"
+                class="rounded-pill text-white p-1 btn3_section1 btn_sec_comman"
+              >
+                Top Artist
+              </button>
+            </a>
+          </div>
+          <div>
+            <a href="podcast_page_final.html">
+              <button
+                type="button"
+                class="rounded-pill text-white p-1 btn4_section1 btn_sec_comman"
+              >
+                Podcast
+              </button>
+            </a>
+          </div>
+        </div>
+          <div class="d-flex align-items-center">
+              <nav>
+    <div class="menu">
+      <ul class="menu-links" id="menuLinks">
+        <li>
+          <a href="#"><i class="h_1"></i> Category ▾</a>
+          <div class="dropdown-content rounded-3">
+            <a href="#">Hindi</a>
+            <a href="#">English</a>
+            <a href="#">Punjabi</a>
+            <a href="#">Hariyanvi</a>
+             <a href="#">Bhakti</a>
+              <a href="#">Ghazal</a>
+              <a href="#">Classical Muisc</a>
+              <a href="#">Filmu Music</a>
+              <a href="#">Folk Music</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+    <nav>
+    <div class="menu">
+      <ul class="menu-links" id="menuLinks">
+        <li>
+          <a href="#"><i class="h_1"></i> Modes & Genres ▾</a>
+          <div class="dropdown-content rounded-3">
+            <a href="#"> Rock</a>
+                    <a href="#">Love</a>
+            <a href="#"> Pop</a>
+              <a href="#">Lofi Songs</a>
+            <a href="#"> Hip-Hop</a>
+         <a href="#">Streaming</a>
+               <a href="#">Party</a>
+                     <a href="#"> English-Hindi Remix</a>                   
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+    <nav>
+    <div class="menu">
+      <ul class="menu-links" id="menuLinks">
+        <li>
+          <a href="#"><i class="h_1"></i> Era ▾</a>
+          <div class="dropdown-content rounded-3">
+            <a href="#">Melodies</a>
+            <a href="#">Best of 80's & 90's</a>
+            <a href="#">Mixtape</a>
+                <a href="#">80's funk</a>
+                  <a href="#">Superhits</a>
+            <a href="#">80's hip-hop & Rap songs</a>
+              <a href="#">Golden Romance hits</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+          </div>
+          </div>
+
+      <h3 class="browse_Music shadow-lg mt-5 mb-5 text-center" style="color: #f55c0f;"> 
+        Albums and Singles by Sangeet
+      </h3>
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">Recent Realise</h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\sitare-jamin-par.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold ">Sitare JameenPar</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jakes Bejoy, Vishal Mishra </p>
+                  <p class="text-white-50 p_card_artist2 mb-5">7
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\war 2.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">WAR 2</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Nikhita Gandhi, Sachet Tandon, Saaj Bhatt, Jubin Nautiyal, and Tsumyoki
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">8 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\param-sundari.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Param Sundari</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Sonu Nigam and Krishnakali Saha,Shreya Ghoshal and Adnan Sami
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">4 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\saiyara-thumbnial.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Saiyaara</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Arijit Singh, Jubin Nautiyal, Shreya Ghoshal, Shilpa Rao, Vishal Mishra, Sachet-Parampara, Faheem Abdullah, and Hansika Pareek. 
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 Tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\baaghi4.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Baaghi 4</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Tanishk Bagchi and Badshah
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\p-pop-culture.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">P-pop Culture</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Karan Aujla (with Ikky)
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">
+                    Studio album ~11 tracks.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\prime.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Prime</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Nirvair Pannu
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">16-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\maestro.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Maestro</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Gurnam Bhullar
+                  </p>
+                   <p class="text-white-50 p_card_artist2 ">15-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Shubh.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Sicario</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Shubh
+                  </p>
+                  <p class="text-white-50 p_card_artist2  ">10 tracks, with  “Buckle Up.”
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\glories day.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">51 Glorious Days</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Yo Yo Honey Singh
+                  </p>
+                  <p class="text-white-50 p_card_artist2 text-trauncet">Big album – 51 tracks.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+         <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\ordinar.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Ordinary</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">  Alex Warren            
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\messy.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Messy</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Lola Young
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\apt.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">APT</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Rosé & Bruno Mars
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\saphheir.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Sapphire</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Ed Sheeran & Arijit Singh
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\blessings.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Blessings</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Calvin Harris & Clementine Douglas
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+                <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3 ms-2">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\love drug.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">LoveDrug</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Lady Gaga
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\killi it girl.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Killin’ It Girl</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">J‑Hope & GloRilla
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\man i need.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Man I Need</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Olivia Dean
+                  </p>
+                </div>
+              </div>
+            </a>
+                  <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\emotional virgin.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Emotional Virgin</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Emeline
+                  </p>
+                </div>
+              </div>
+            </a>
+                  <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\restless love.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Relentless Love</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Sophie Ellis‑Bextor
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">Love Hits</h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\ashiqui2.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Aashiqui2</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">ARjit
+                    singh, shreya Ghosal, kk
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\Yeh Jawaani Hai Deewani.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Yeh Jawani hai 
+                    Deewani
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\tamasha.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Tamasha</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     A.R. Rahman with lyrics by Irshad Kamil
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\e-dilhai.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">E Dil Hai Mushkil</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit singh, Amit Mishra& Shilpa rau
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\karbir-singh.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Kabir Singh</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Sachet Tandon, Parampara Thakur, Vishal Mishra,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3 ">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\shiddat.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Shiddat</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Manan Bhardwaj,Sachet Tandon, Parampara Tandon, and Sachin-Jigar
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\shershah.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Shershaah</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jubin Nautiyal, Asees Kaur, B Praak, Jasleen Royal, Darshan Raval, and Palak Muchhal
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Varun Dhawan Bhediya.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Bhediya</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Sachin Sanghvi, Jigar Saraiya, Amitabh Bhattacharya, Rashmeet Kaur, Ash King, Vishal Dadlani, Sukhwinder Singh, Divya Kumar, and Sakshi Holkar. 
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">5 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\barsat-ki dhun.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Barsaat Ki Dhun</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jubin Nautiyal & Rochak Kohli (feat.)
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Single Clip
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\chearfull.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Heeriye</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jasleen Royal & Arijit Singh
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Single Featuring
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">90s Superhit jodi</h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\dev-das.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Devdas</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">ARjit
+                    singh, shreya Ghosal, kk
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Veer-Zaara (2004).jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Veer-Zaara</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Lata Mangeshkar, Udit Narayan, Sonu Nigam, Jagjit Singh, Roop Kumar Rathod, Gurdas Maan, Pritha Mazumder, and the Hussain brothers (Ahmed, Javed, and Mohammed).
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">11 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\dil.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Dil</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Udit Narayan, Anuradha Paudwal, Suresh Wadkar, and Sadhana Sargam.          </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Saajan _.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Saajan</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Kumar Sanu, Alka Yagnik, Anuradha Paudwal, and Pankaj Udhas, with a total of 9 songs. The songs were composed by Nadeem-Shravan
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Dilwale Dulhania Le Jayenge.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Dilwale Dulhania Le Jayenge</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Lata Mangeshkar, Asha Bhosle, Kumar Sanu, Abhijeet Bhattacharya, and Udit Narayan.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks          </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>  
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\dil to pgl h.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Dil to pagal hai</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Lata Mangeshkar, Udit Narayan, Hariharan, and Asha Bhosle
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\kuch kuch hota hai.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Kuch Kuch Hota Hai</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Udit Narayan, Alka Yagnik, Kumar Sanu, Kavita Krishnamurthy, and Manpreet Akhtar
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">8 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Hum Dil De Chuke Sanam.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Hum Dil De Chuke Sanam</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Kavita Krishnamurthy, Ustad Sultan Khan, Shankar Mahadevan, Mohammed Salamat, Dominique Cerejo, K.K., Damayanti Bardai, and Jyotsna
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">11 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\taal.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Taal</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Alka Yagnik, Udit Narayan, Anuradha Sriram, Hariharan, Sukhwinder Singh, Asha Bhosle, and others,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">12 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Hum Aapke Hai Kaun.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Hum Aapke Hain Koun..!</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Lata Mangeshkar, S. P. Balasubrahmanyam, Kumar Sanu, Udit Narayan, Shailendra Singh, and Sharda Sinha
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">14 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+         <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">20's Iconic Music Album
+        </h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Shayad.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Shayad</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Love Aaj Kal
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh
+                    </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Malang.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Malang Title Track</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Malang
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Ved Sharma
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\tuje-kitn.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Tujhe Kitna Chahne Lage (Reprise)</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Kabir Singh
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\choti choti.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Choti Choti Baatein</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Bandish Bandits (Amazon Prime Series)
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Shivam Mahadevan & others
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\raataan lambiya.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Raataan Lambiyan</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Shershaah
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Jubin Nautiyal, Asees Kaur
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\ranjha.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Ranjha</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                   Shershaah
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">B Praak, Jasleen Royal
+                    </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\lut gaye.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Lut Gaye</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Single (Emraan Hashmi)
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Jubin Nautiyal
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\tum aaoge.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Tum Aaogey</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Bell Bottom
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Armaan Malik
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\kesariya.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Kesariya</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Brahmāstra
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\jhome jo pathan.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Jhoome Jo Pathaan</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Pathaan
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh, Sukriti & Vishal
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+                <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\apna bana le piya.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Apna Bana Le</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Bhediya
+                   
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh
+                    </p>
+                </div>
+              </div>
+            </a>
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\tere pyar me.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Tere Pyaar Mein</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Tu Jhoothi Main Makkaar
+                   
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh, Nikhita Gandhi
+                    </p>
+                </div>
+              </div>
+            </a>
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\pasoori.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Pasoori</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Coke Studio          
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Ali Sethi, Shae Gill
+                    </p>
+                </div>
+              </div>
+            </a>
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\chaleya.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Chaleya</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jawan
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">Arijit Singh, Shilpa Rao
+                    </p>
+                </div>
+              </div>
+            </a>
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\dil se dil tk.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Dil Se Dil Tak</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Bawaal
+                  </p>
+                  <p class="text-white-50 p_card_artist2  text-truncate">Laqshay Kapoor, Akashdeep Sengupta
+                    </p>
+                </div>
+              </div>
+            </a>
+            
+  
+            
+          </div>
+        </section>
+      </section>
+
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">Punjabi hit Album 
+        </h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\ghost.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Ghost</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                  Diljit Dosanjh
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">
+                    22 songs.</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\bacthafuku.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Bacthafucup</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Karan Aujla
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">13 songs
+                  </p>
+                </div>
+              </div>
+            </a>
+                    <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\all rounder.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Alll Rounder</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Jassie Gill
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">13 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\saroor.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Saroor</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arjan Dhillon & MXRCI
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">15 Songs.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\making-memories.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate ">Making Memories</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Karan Aujla & Ikky
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\rise above hate.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Rise Above Hate</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    AP Dhillon
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">1 Song
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\man-of the moon.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Man Of The Moon</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Guru Randhawa
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+                  <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\moose-tap.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Moosetape</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Sidhu Moose Wala
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">32 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+              <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\click.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Click</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Nirvair Pannu
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">50 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\bohema.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold"> I Am ICON</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Bohemia
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">14 Songs
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+      
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">English Culture
+        </h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+                        <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\europihia.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Euphoria</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Olivia Rodrigo
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">
+                    Studio album ~11 tracks.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\midnight--sun.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Midnight Sun</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Harry Styles
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\belli-elish.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Plastic World</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Billie Eilish
+                  </p>
+                      <p class="text-white-50 p_card_artist2 ">12-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\dua-lipa.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Neon Dreams</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Dua Lipa
+                  </p>
+                  <p class="text-white-50 p_card_artist2  ">19 tracks album
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Sam Smith - In the Lonely Hour.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Tales of the Heart</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                   – Sam Smith
+                  </p>
+                      <p class="text-white-50 p_card_artist2  ">15 tracks album
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+                    <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\fver-drem.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Fever Dream</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – The Weeknd
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\love-unfolding.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Love Unfolding</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Taylor Swift
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+              <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\doja-cat.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Crush on You</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    – Doja Cat
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">11-track album.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+
+      <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">Merories of Love</h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\kalnak.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Kalank</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Arijit Singh, Shreya Ghoshal, Neeti Mohan, Shilpa Rao, Antara Mitra, Javed Ali, Tushar Joshi, and Jonita Gandhi.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Bajirao Mastani.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Bajiraou Mastani</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Shreya Ghoshal, Arijit Singh, Vishal Dadlani, Sukhwinder Singh, Payal Dev, Ganesh Chandanshive,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\sanam-teri-kasa-img.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Sanam teri Kasam</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Himesh Reshammiya, Ankit Tiwari, Arijit Singh, Palak Muchhal, Neeti Mohan, Akasa Singh, Sreerama Chandra, and Mohammed Irfan
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Raabta.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Raabta</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Arijit Singh, Nikhita Gandhi, Diljit Dosanjh, Pardeep Singh Sran, Raftaar, Altamash Faridi, Neha Kakkar, and Atif Aslam.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\woh lamhe.png" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Woh Lamhe</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    KK, Shreya Ghoshal, Jawad Ahmad, Kunal Ganjawala, and Glenn John,Pritam and Roop Kumar Rathod
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\half-girlfriend.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Half Girlfriend</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Ash King, Shashaa Tirupati, Rahul Mishra, Shraddha Kapoor, and Atif Aslam,ARjit
+                    singh, shreya Ghosal, kk
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">14
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\khamosiya.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Khamoshiya</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Jeet Gannguli, and Ankit Tiwari
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">11 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+              <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Hamari Adhuri Khani.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Hamari Aadhuri Khanani</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                 Papon,    Arijit Singh, Shreya Ghoshal, and Deepali Sathe
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6 tracks
+                  </p>
+                </div>
+              </div>
+            </a>     
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\ek villiin returns.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Ek Villain Returns</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Ankit Tiwari, Raghav Chaitanya, Shreya Ghoshal, Altamash Faridi, and Tara Sutaria,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\ashiqui2.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Aashiqui 2</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Arijit Singh, Ankit Tiwari, and Mithoon
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">10 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+
+         <section>
+        <h4 class="text-white mt-5 mb-4 ms-4">Explore More Albums</h4>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Dhadak.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Dhadak</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Ajay Gogavale, Atul Gogavale, and Shreya Ghoshal. 
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">4 tracks
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\lukka-chupii.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Luka-Chupi</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Akhil, Dhvani Bhanushali, Tony Kakkar, and others, with music composed by Tanishk Bagchi and others. 
+                  </p>    
+                  <p class="text-white-50 p_card_artist2 ">5 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Stree 2.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Stree</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Aastha Gill, Sachin Sanghvi, Jigar Saraiya, Divya Kumar, Ash King, Badshah, and Nikhita Gandhi.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">4 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Kedarnath.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Kedarnath</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Amit Trivedi, Dev Negi, Arijit Singh, Nikhita Gandhi, and Asees Kaur.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">5 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\LOVE AAJ KAL.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Love Aaj Kal</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Shashwat Singh, Darshan Raval, Antara Mitra, KK, Mohit Chauhan, Raftaar, Nikhita Gandhi, and Shilpa Rao,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">11 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\tu-juthi-me makar.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Tu Jhothi Me Makkar</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">Arijit Singh, Nikhita Gandhi, Sunidhi Chauhan, Shashwat Singh, Jubin Nautiyal, Shreya Ghoshal, and Divya Kumar,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Rocky Aur Rani Kii Prem Kahaani.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Rocky or Rani ki Prem Kahani</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Shreya Ghoshal, Jonita Gandhi, Darshan Raval, Bhoomi Trivedi, Sonu Nigam, Shilpa Rao, Sachet Tandon, Dev Negi, and Dharmendra
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">15 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\gangubai-kathiyawad.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Gangubai-Kathiyawadi</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Neeti Mohan, Jahnvi Shrimankar,Arijit Singh, Shreya Ghoshal,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">6 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Chennai Express.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Chennai Express</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Sunidhi Chauhan, S. P. Balasubrahmanyam, Jonita Gandhi, Neeti Mohan, Chinmayi, Gopi Sundar, Vishal Dadlani, Brodha V, Smokey, Enkore, Natalie Di Luccio, and Yo Yo Honey Singh,arijit Singh
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\student-of the-year.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold  text-truncate">Student of the year</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                     Vishal Dadlani, Shekhar Ravjiani, Shreya Ghoshal, Udit Narayan, Salim Merchant, Neeti Mohan, Benny Dayal, Sunidhi Chauhan, Shahid Mallya, Shefali Alvares, and Nazia Hassan
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+                <section class="section_bottom">
+          <div class="d-flex align-items-center  gap-2">
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ms-2">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\stree-2.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">
+                    Stree2
+                  </p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">ASachin-Jigar, Madhubanti Bagchi, Divya Kumar, Pawan Singh, Simran Choudhary, Vishal Mishra, Varun Jain, and Shilpa Rao.
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">4
+                    trakcs</p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\tum-mile.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Tum Mile</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Neeraj Shridhar,KK ,Javed Ali ,Mohit Chauhan ,Shafqat Amanat Ali 
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">9 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\Satyaprem Ki Katha.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold text-truncate">Satyaprem ki Gatha</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                      Arijit Singh, Tulsi Kumar, Payal Dev, Vishal Mishra, Manan Bhardwaj, Meet Bros., Monali Thakur,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">8 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album">
+                <div class="card-body">
+                  <img src="c:\users\dell\Desktop\Img_project\baaghii.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Baaghi</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Abhijeet, Anuradha Paudwal, Amit Kumar, and Kavita Krishnamurthy
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">8 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          
+            <a href="#" class="a_card_artist mt-3">
+              <div class="card   card_album ">
+                <div class="card-body">
+                  <img src="c:\Users\DELL\Desktop\Img_project\fitoor.jpg" class="img_card_artist rounded-3 " />
+                  <p class="text-white mt-1 fs-5 fw-bold">Fitoor</p>
+                  <p class="text-white-50 p_card_artist text-truncate fs-6">
+                    Arijit Singh, Amit Trivedi, Zeb Bangash, Sunidhi Chauhan, and Jubin Nautiyal,
+                  </p>
+                  <p class="text-white-50 p_card_artist2 ">7 tracks
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <!-- footer -->
+      <footer class="text-center">
+        <div class="footer d-flex align-items-center">
+          <img src=" sangeet logo.png" class="img_footer" />
+          <div class="d-flex align-items-center gap-5">
+            <ol class="list-unstyled me-5">
+              <h5 class="text-white">Explore</h5>
+              <li class="mt-3 mb-2">
+                <a href="#" class="text-decoration-none text-white">
+                  About Us
+                </a>
+              </li>
+              <li class="mb-2">
+                <a href="Artist_page.html" class="text-decoration-none text-white">Artist</a>
+              </li>
+              <li class="mb-2">
+                <a href="Albmuns_page.html" class="text-decoration-none text-white">Albums</a>
+              </li>
+              <li class="mb-2">
+                <a href="myplaylist.html" class="text-decoration-none text-white">Playlist</a>
+              </li>
+              <li class="mb-2">
+                <a href="podcast_page_final.html" class="text-decoration-none text-white">Podcast</a>
+              </li>
+            </ol>
+            <ol class="list-unstyled me-5">
+              <h5 class="text-white h_footer">Legal</h5>
+              <li class="mt-3 mb-2">
+                <a href="Privacy_Policy.html" class="text-decoration-none text-white">Privacy Policy</a>
+              </li>
+              <li class="mb-2">
+                <a href="Terms.html" class="text-decoration-none text-white">Terms of Use</a>
+              </li>
+            </ol>
+            <ol class="list-unstyled">
+              <h5 class="text-white h_footer">Support</h5>
+              <li class="mt-3 mb-2">
+                <a href="faq.html" class="text-decoration-none text-white">FAQ's</a>
+              </li>
+              <li class="mb-2">
+                <a href="contact2.html" class="text-decoration-none text-white">Contact Us</a>
+              </li>
+            </ol>
+          </div>
+        </div>
+        <div class="text-white-50 w-100 h-25 bg-dark mb-0 p-2">
+          <p class="para_last_footer">@2025 Sangeet. All Right Reserved--</p>
+          <p class="para_last_footer">Privacy Policy | Terms & Conditions</p>
+        </div>
+      </footer>
+    </section>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>

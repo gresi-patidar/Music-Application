@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads - Music Player</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+
+    /* Header */
+    .download-header {
+      background: linear-gradient(135deg, #1db954, #121212);
+      padding: 60px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    }
+    .download-header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+    }
+    .download-header p {
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+
+    /* Song Card */
+    .song-card {
+      background: #1a1a1a;
+      border-radius: 18px;
+      padding: 15px;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    }
+    .song-card:hover {
+      transform: translateY(-5px);
+      background: #262626;
+    }
+    .song-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .song-info img {
+      width: 70px;
+      height: 70px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+    }
+    .song-details h6 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .song-details small {
+      color: #bbb;
+    }
+
+    /* Actions */
+    .song-actions button {
+      background: transparent;
+      border: none;
+      color: #1db954;
+      font-size: 1.5rem;
+      margin-left: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .song-actions button:hover {
+      color: #17a84a;
+      transform: scale(1.2);
+    }
+
+    /* Add form */
+    .add-form input {
+      border-radius: 30px;
+      padding: 10px 15px;
+      border: none;
+      outline: none;
+    }
+    .btn-add {
+      background: #1db954;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 25px;
+      color: white;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-add:hover {
+      background: #17a84a;
+    }
+
+    /* Player */
+    .player-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #121212;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      border-top: 2px solid #1db954;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.6);
+    }
+    audio {
+      width: 80%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <section class="download-header">
+    <h1>⬇️ My Downloads</h1>
+    <p>Your saved songs appear here • Play offline or online</p>
+
+    <!-- Add Song Form -->
+    <div class="add-form mt-4 d-flex justify-content-center flex-wrap gap-2">
+      <input type="text" id="songTitle" placeholder="Song title">
+      <input type="text" id="songArtist" placeholder="Artist name">
+      <input type="text" id="songCover" placeholder="Cover image URL">
+      <input type="text" id="songUrl" placeholder="Song URL (mp3)">
+      <button class="btn-add" onclick="downloadSong()">➕ Add</button>
+    </div>
+  </section>
+
+  <!-- Downloads -->
+  <section class="container my-5">
+    <h2 class="mb-4">🎵 Downloaded Songs</h2>
+    <div id="downloadContainer" class="row g-4"></div>
+  </section>
+
+  <!-- Audio Player -->
+  <div class="player-bar">
+    <audio id="audioPlayer" controls></audio>
+  </div>
+
+  <script>
+    let downloads = JSON.parse(localStorage.getItem("downloads")) || [];
+
+    function downloadSong() {
+      let title = document.getElementById("songTitle").value;
+      let artist = document.getElementById("songArtist").value;
+      let cover = document.getElementById("songCover").value || "https://via.placeholder.com/60";
+      let url = document.getElementById("songUrl").value;
+
+      if (!title || !artist || !url) {
+        alert("Please enter Song Title, Artist & URL");
+        return;
+      }
+
+      let song = { title, artist, cover, url };
+      downloads.push(song);
+      localStorage.setItem("downloads", JSON.stringify(downloads));
+      displayDownloads();
+
+      // Clear inputs
+      document.getElementById("songTitle").value = "";
+      document.getElementById("songArtist").value = "";
+      document.getElementById("songCover").value = "";
+      document.getElementById("songUrl").value = "";
+    }
+
+    function displayDownloads() {
+      let container = document.getElementById("downloadContainer");
+      container.innerHTML = "";
+
+      downloads.forEach((song, index) => {
+        container.innerHTML += `
+          <div class="col-md-4">
+            <div class="song-card d-flex justify-content-between align-items-center">
+              <div class="song-info">
+                <img src="${song.cover}" alt="Song Cover">
+                <div class="song-details">
+                  <h6>${song.title}</h6>
+                  <small>${song.artist}</small>
+                </div>
+              </div>
+              <div class="song-actions">
+                <button onclick="playSong(${index})">▶</button>
+                <button onclick="removeSong(${index})">❌</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    function playSong(index) {
+      let player = document.getElementById("audioPlayer");
+      player.src = downloads[index].url;
+      player.play();
+    }
+
+    function removeSong(index) {
+      downloads.splice(index, 1);
+      localStorage.setItem("downloads", JSON.stringify(downloads));
+      displayDownloads();
+    }
+
+    // Load saved downloads on page load
+    displayDownloads();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    padding-left: 20px;
+    /* width: 100%; */
+}
+.img_head{
+    width: 50px;
+}
+.a_div_head{
+    margin-left: 750px;
+}
+.a_div_head2{
+    margin-right: 50px;
+}
+.Hover_effect_btn:hover{
+    background-color: orange;
+    padding: 10px;
+    border-radius: 50px;
+    transform: scale(1.1);
+    transition: 1s;
+}
+/* header */
+p{
+    font-size: 14px;
+    margin-top: 40px;
+}
+h3{
+    color: #f55c0f;
+    margin: 20px;
+}

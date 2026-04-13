@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    padding-left: 20px;
+    /* width: 100%; */
+}
+.img_head{
+    width: 50px;
+}
+.Hover_effect_btn:hover{
+    background-color: orange;
+    padding: 10px;
+    border-radius: 50px;
+    transform: scale(1.1);
+    transition: 1s;
+}
+.a_div_head{
+    margin-left: 750px;
+}
+.a_div_head2{
+    margin-right: 50px;
+}
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+    }
+    .playlist-header {
+      background: linear-gradient(to right, #0625be, #4b8debcf);
+      padding: 40px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      text-align: center;
+    }
+    .playlist-header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .song-item {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: 0.3s;
+    }
+    .song-item:hover {
+      background: #262626;
+    }
+    .song-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .song-info img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+    }
+    .song-actions button {
+      background: transparent;
+      border: none;
+      color: #1db954;
+      font-size: 1.2rem;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    .song-actions button:hover {
+      color: #17a84a;
+    }
+    .add-form input {
+      border-radius: 30px;
+      padding: 8px 15px;
+      border: none;
+      outline: none;
+    }
+    .btn-add {
+      /* background-image: linear-gradient(rgb(3, 17, 36),rgb(31, 38, 40)); */
+      background-color: orange;
+      border: none;
+      border-radius: 30px;
+      padding: 8px 20px;
+      color: white;                 
+      font-weight: 600;
+      margin-left: 10px;
+    }
+    .btn-add:hover {
+      background: white;
+      color: black;
+    }

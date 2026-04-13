@@ -1,0 +1,365 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.header{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;    
+    width: 80%;
+}
+.main-logo{
+    width: 50px;
+}
+.VR_line{
+    width: 3px;
+    color: white;
+}
+.header_searchbar{
+    width: 400px;
+    border: 1px solid #f56309;
+    background-color: rgb(59, 58, 58);
+}
+.a_head{
+    color: #f56309;
+    text-decoration: none;    
+}
+.a_head:hover{
+    color: white;
+    text-decoration: underline #f56309;
+}
+.header_btn1{
+      font-size: 13px;
+  background-color: #f56309;
+  border: none;
+  width: 80px;
+}
+.header_btn1:hover {
+  border: 1.5px solid #f56309;
+  background-color: transparent;
+  transform: scale(1.1);
+  transition: 1s;
+}
+.header_btn2 {
+  font-size: 13px;
+  background-color: transparent;
+  border: none;
+  border: 1.5px solid #f56309;
+  width: 80px;
+}
+.header_btn2:hover {
+  background-color: #f56309;
+  transform: scale(1.1);
+  transition: 1s;
+}
+
+/* main-section */
+.section_right_colums_main{
+    margin-left: 210px;
+}
+/* sections */
+.section2{
+    position: fixed;
+    margin-top: 13px;
+    height: max-content;   
+    margin-left: 50px;
+}
+.section2_logo{
+    width: 30px;
+}
+.browse_Music {
+  color: #f56309;
+}
+.section2_para {
+  font-size: 14px;
+}
+/* section1 */
+.div_section1{
+   background-color: rgb(55, 55, 55);;
+    height: max-content;
+    width: 100%;
+}
+.btn1_section1 {
+  background-color: transparent;
+  width: 60px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn2_section1 {
+  background-color: transparent;
+  width: 85px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn3_section1 {
+  background-color: transparent;
+  width: 92px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn4_section1 {
+  background-color: transparent;
+  width: 65px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn5_section1 {
+  background-color: transparent;
+  width: 80px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn6_section1 {
+  background-color: transparent;
+  width: 97px;
+  border: 1px solid #f56309;
+  font-size: 10px;
+}
+.btn1_section1:hover{
+       background-color: #f56309;
+}
+.btn2_section1:hover{
+    background-color: #f56309;
+}
+.btn3_section1:hover{
+ background-color: #f56309;
+}
+.btn4_section1:hover{
+ background-color: #f56309;
+}
+.btn5_section1:hover{
+ background-color: #f56309;
+}
+.btn6_section1:hover{
+ background-color: #f56309;
+}
+
+    .header_bottom{
+      position: relative;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(15,23,42,0.9)),
+                  url("bg-1.jpg") center/cover;
+      padding: 2rem 2rem;
+      text-align: center;
+      margin-top: -515px;
+    }
+    .img_artist{
+      width: 250px;
+    }
+
+/* desging */
+.Img_top{
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    margin: 40px;
+}
+.a_btn_top{
+    background-color: #f56309;
+    border: 1px solid #f56309;
+    color: white;
+    width: 100px;  
+
+}
+.a_btn_top:hover{
+    color: #f56309;
+    background-color: transparent;
+        border: 1px solid #f56309;
+}
+
+/*  another*/
+.section_top{
+  width: 100%;
+  height: 600px;
+}
+.div_img_top{
+  width: 100%;
+  height: 70px;
+  background-image: linear-gradient(rgb(245, 94, 0), rgb(255, 149, 0));
+  margin-top: 18px;
+}
+.btn_top{
+  margin-left: -240px;
+}
+.a_btn_link{
+  width: 100px;
+}
+.a_btn_link:hover{
+  width: 100px;
+  background-color: rgba(245, 245, 245, 0.705);
+}
+.playlist_icon{
+  gap: 1000px;
+}
+.img_top{
+  width: 300px;
+  height: 300px;
+  margin-top: 150px;
+}
+.a_btn_top{
+  width: 100px;
+  background-color: #f56309;
+  color: white;
+    border: 1px solid #f56309;
+    margin-inline: 450px;
+}
+.a_btn_top:hover{
+  background-color: transparent;
+  color:#f56309;
+  border: 1px soild #f56309;
+}
+.a_btn_top2{
+  width: 130px;
+   background-color: transparent;
+  color:#f56309;
+  border: 1px solid #f56309;
+}
+.a_btn_top2:hover{
+   background-color: #f56309;
+  color: white;
+}
+h3:hover{
+  text-decoration: underline white;
+}
+.div_p3{
+  font-size: 13px;
+  margin-left: 30px;
+}
+ .img_song{
+    width: 40px;
+    height: 40px;
+    margin-top: -12px
+ }
+ .d_img_track{
+  margin-left: 5px;
+ }
+ .p_track{
+  font-size: 13px;
+  margin-top: -13px;
+  margin-left: -200px;
+ }
+ .duration_song{
+  margin-left: -180px;
+ }
+ .icon_both{
+  margin-top: -15px;
+ }
+ .hr_between{
+  margin-top: -1px;
+ }
+ hr{
+  width: 81%;
+  margin-left: 70px;
+ }
+.main_div_track{
+  margin-left: 40px;
+    border-bottom: 0.5px solid rgba(245, 245, 245, 0.511);
+}
+.main_div_track:hover{
+  background-color: #f56309;
+}
+ .img_latest{
+    height: 400px;
+ }
+ .section_carousel{
+    width: 100%;
+    height: 300px;
+    background-color: rgba(78, 77, 77, 0.409);
+ }
+ .img_playlist{
+    width: 250px;
+    height: 220px;
+ }
+ .p_playlist{
+    margin-left: 60px;
+ }
+.section_playlist:hover{
+  transform: scale(0.9);
+  transition: 1s;
+}
+/* album */
+.a_card_artist{
+  text-decoration: none;
+}
+.a_card_artist:hover{
+  text-decoration: underline white;
+}
+.card{
+    height: 250px;
+    width: 200px;
+    background-color: black;
+}
+.card:hover{
+  background-color: rgb(41, 40, 40);
+}
+.img_card_artist{
+    width: 180px;
+    height: 150px;
+    margin-inline: -7px;
+    margin-top: -5px;
+}
+.p_card_artist{
+  margin-top: -15px;
+}
+.p_card_artist2{
+  margin-top: -15px;
+  font-size: 13px;
+}
+
+/* Rrecomend arsit */
+.a_show{
+  color: #f56309;
+  text-decoration: none;
+  font-size: 14px;
+}
+.a_show:hover{
+  text-decoration: underline #f56309;
+}
+.card_artist{
+    height: 230px;
+    background-color: black;
+}
+.card_artist:hover{
+   transform: scale(1.1);
+   transition: 6sec;
+   transition-delay: 0.2s;
+     background-color: rgb(41, 40, 40);
+}
+.Artist_img_2{
+      width: 170px;
+      height: 170px;
+}
+.text_artist {
+   margin-top: -15px;
+  font-weight: 700;
+}
+.img_artist{
+  width: 180px;
+  height: 180px;
+}
+
+/* footer */
+.footer{
+  height: 400px;
+  width: 75%;
+  background-color: #000000;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-inline: 170px;
+}
+.img_footer{
+  width: 100px;
+  margin-right: 100px;
+  margin-top: -150px;
+}
+.h_footer{
+  margin-top: -100px;
+}
+.a_footer:hover{
+  color: #f56309;
+}
+.para_last_footer{
+  font-size: 13px;
+  margin: 0px;
+}

@@ -1,0 +1,134 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    padding-left: 20px;
+    /* width: 100%; */
+}
+.img_head{
+    width: 50px;
+}
+.Hover_effect_btn:hover{
+    background-color: orange;
+    padding: 10px;
+    border-radius: 50px;
+    transform: scale(1.1);
+    transition: 1s;
+}
+.a_div_head{
+    margin-left: 750px;
+}
+.a_div_head2{
+    margin-right: 50px;
+}
+
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .ringtone-container {
+      max-width: 1000px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+    .page_title{
+        color:#ff6709;
+    }
+    /* Search Bar */
+    .search-bar {
+        border: 1px solid black;
+        background: #3b3a3af3;
+        margin-inline: 250px;
+    }
+    .search-bar input {
+      background: #1e1e1e;
+      border: none;
+      color: #fff;
+      border-radius: 12px;
+      padding: 12px 15px;
+    }
+    .search-bar input:focus {
+      background: #2a2a2a;
+      outline: none;
+      box-shadow: none;
+    }
+    .song-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .song-card:hover {
+      transform: scale(1.02);
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .song-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .song-info img {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+    .song-details {
+      display: flex;
+      flex-direction: column;
+    }
+    .song-title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .song-artist {
+      font-size: 14px;
+      color: #bbb;
+    }
+    .song-actions {
+      display: flex;
+      gap: 10px;
+    }
+    .btn-play, .btn-ringtone {
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn-play {
+      background: #2a2a2a;
+      color: #fff;
+    }
+    .btn-play:hover {
+      background: #444;
+    }
+    .btn-ringtone {
+      background: linear-gradient(135deg, #ff4d4d, #ff884d);
+      color: #fff;
+    }
+    .btn-ringtone:hover {
+      opacity: 0.9;
+    }
+    .current-ringtone {
+      margin-top: 30px;
+      text-align: center;
+      padding: 20px;
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .current-ringtone h5 {
+      margin-bottom: 8px;
+      font-weight: 600;
+    }

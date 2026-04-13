@@ -1,0 +1,90 @@
+
+.div1_sec1{
+       background-color:rgb(0,0,0,0.5);
+       height: 500px;
+}
+.p1_div1{
+    font-size: 50px;
+}
+.section2{
+    width: 920px;
+    height: 560px;
+    border: 1px solid orangered;
+    margin-left: 30px;  
+}
+.p2_sec2{
+    color: orangered;
+    margin-top: -20px;
+}
+.input_field1{
+    background-color: rgb(255, 255, 255);
+    width: 230px;
+    border: 1px solid orangered;
+}
+.lable_1{
+    font-size: 13px;
+    margin-top: 5px;
+}
+.input_field2{
+    height: 130px;
+    width: 235px;
+    background-color: rgb(255, 254, 254);
+     border: 1px solid orangered; 
+}
+.Send_btn{
+    background-color:black;
+    width: 230px;
+}
+.p_orange{
+    color:orangered;
+}
+.Subdiv_rigth{
+    background-color: rgb(22, 22, 22);
+    height: 150px;
+    width: 230px; 
+}
+.Subdiv_rigth:hover{
+    transform: scale(1.1);
+    transition: 1s;
+    border: 1px solid #F45C0B;
+}
+.img_contact1{
+        width: 31px;
+    border: 2px solid #F45C0B;
+    border-radius: 50%;
+    padding: 7px;
+        margin-top: 30px;
+}
+.img_contact{
+    width: 35px;
+    border: 2px solid #F45C0B;
+    border-radius: 60%;
+    padding: 5px;
+    margin-top: 30px;
+}
+.p1_heading{
+    font-size: 14px;
+}
+.p_email{
+    font-size: 11px;
+    margin-top: -15px;
+}
+.a_link1{
+    width: 42px;
+}
+.a_link2{
+    width: 35px;
+}
+.a_link3{
+    width: 40px;
+    }
+.div_contact{
+        background-color:#F45C0B;
+        width: 307px;
+        height: 560px;
+        margin-top: -24px;
+        box-shadow:1px 1px 2px 2px rgb(206, 205, 205);
+}
+.section_right_main{
+    margin-left: -950px;
+}

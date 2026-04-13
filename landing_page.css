@@ -1,0 +1,210 @@
+
+    :root {
+      --orange: #ff6a00;
+      --orange-light: #ff884d;
+      --black: #0d0d0d;
+      --dark-gray: #1f1f1f;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ===================== HEADER ===================== */
+    .top-header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .top-header .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 1.5px;
+    }
+
+    .top-header .nav-buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+     .btn-nav1 {
+      background: transparent;
+      border: 1.5px solid rgb(255, 136, 0);
+      color: rgb(255, 136, 0);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 100px;
+    }
+        .btn-nav1:hover {
+      background-color: #fff;
+      color: var(--orange);
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #ffffffcc;
+    }
+    .btn-nav{
+        background-image: linear-gradient(orangered,orange);
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      width: 120px;
+      border: none;
+    }
+    .btn-nav:hover  {
+         background-color: #fff;
+      color: var(--orange);
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #ffffffcc;
+    }
+    .a_3{
+        text-decoration: none;
+        margin-left: 30px;
+    }
+     .a_3:hover{
+        text-decoration: underline rgb(230, 94, 3);
+    }
+
+    /* ===================== HERO SECTION ===================== */
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1511376777868-611b54f68947') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 100px;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 0 20px;
+      animation: floatIn 3s ease-in-out;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      color: var(--orange);
+      margin-bottom: 20px;
+      text-shadow: 0 0 20px #ff6a00aa;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      color: #dddddd;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-hero {
+      background: linear-gradient(orange, orangered);
+      color: var(--black);
+      padding: 15px 35px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px #ff6a0040;
+    }
+
+    .btn-hero:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 20px #ff6a00cc;
+    }
+
+    @keyframes floatIn {
+      0% { opacity: 0; transform: translateY(50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===================== FEATURES & FOOTER (unchanged) ===================== */
+    .features {
+      padding: 60px 20px;
+      background-color: var(--dark-gray);
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2.5rem;
+      color: var(--orange);
+      margin-bottom: 30px;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      background: #121212;
+      padding: 30px;
+      width: 300px;
+      border-radius: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px var(--orange);
+    }
+
+    .card h3 {
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #bbb;
+    }
+
+    footer {
+      background: #0a0a0a;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      .features h2 {
+        font-size: 2rem;
+      }
+    }

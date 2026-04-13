@@ -1,0 +1,61 @@
+.main_section {
+  margin: 0px;
+  margin-top: 50px;
+}
+.div1_sec1 {
+  border: 1px solid white;
+  background-image: linear-gradient(#f45c0b, #fa8d11);
+  height: 350px;
+  margin-left: 240px;
+}
+.img_left {
+  width: 185px;
+  margin-top: 80px;
+  margin-inline: 35px;
+}
+.main_div2 {
+  border-bottom-left-radius: 50px;
+  border-top-left-radius: 50px;
+  margin-left: -50px;
+  height: 450px;
+}
+.p1_div2 {
+  font-size: 13px;
+  color: #fa8d11;
+}
+.input_filed1 {
+  background-color: rgb(51, 49, 49);
+  border: 1px solid #f5860f;
+}
+.div_otp {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #f5860f;
+}
+.hr_div {
+  width: 10px;
+  height: 1px;
+  border: 1px solid white;
+}
+.btn_verify {
+  background-color: #f5860f;
+  width: 200px;
+}
+.btn_verify:hover {
+      background-color: #f46b02;
+}
+
+.btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active {
+    background-color: #f5860f;
+}
+.p_resend {
+  font-size: 13px;
+}
+.a_resend {
+  background-color: white;
+}
+.a_resend:hover {
+  background-color: #f5860f;
+  color: white;
+  padding: 6px;
+}

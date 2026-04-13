@@ -1,0 +1,153 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    padding-left: 20px;
+    /* width: 100%; */
+}
+.img_head{
+    width: 50px;
+}
+.Hover_effect_btn:hover{
+    background-color: orange;
+    padding: 10px;
+    border-radius: 50px;
+    transform: scale(1.1);
+    transition: 1s;
+}
+.a_div_head{
+    margin-left: 750px;
+}
+.a_div_head2{
+    margin-right: 50px;
+}
+ 
+ body {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .favo_top{
+        width: 100%;
+        height: 400px;   
+        background-image: linear-gradient(rgb(5, 26, 133),rgb(44, 65, 185),black);
+    }
+    .place1{
+      border: none;
+      width: 500px;
+      background-color: rgba(245, 245, 245, 0.845);
+    }
+    .place2{
+         border: none;
+      width: 100px;
+      background-color: rgba(245, 245, 245, 0.845);
+    }
+    .favorites-container {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+
+    .page-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 30px;
+      text-align: center;
+      background: linear-gradient(45deg, #ff4d4d, #ff884d);
+      /* -webkit-background-clip: text; */
+      -webkit-text-fill-color: transparent;
+    }
+
+    .song-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, background 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .song-card:hover {
+      transform: scale(1.03);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .song-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .song-info img {
+      width: 70px;
+      height: 70px;
+      border-radius: 15px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      position: relative;
+    }
+
+    .song-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .play-overlay {
+      position: absolute;
+      left: 25px;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .song-card:hover .play-overlay {
+      opacity: 1;
+      cursor: pointer;
+    }
+
+    .song-details {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .song-title {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .song-artist {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    .song-actions {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .song-actions button {
+      background: none;
+      border: none;
+      color: #ff4d4d;
+      font-size: 20px;
+      cursor: pointer;
+      transition: transform 0.2s, color 0.3s;
+    }
+
+    .song-actions button:hover {
+      transform: scale(1.2);
+      color: #ff1a1a;
+    }

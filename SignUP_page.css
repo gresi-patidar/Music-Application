@@ -1,0 +1,93 @@
+.main_section{
+    margin-inline: 100px;
+    position: fixed;
+}
+.sec_left{
+    background-image: linear-gradient( #e5c2c2,#F55C0F,#F5860F, #181616);
+    margin-left: 150px;
+    width: 400px;
+    height: 530px;
+    border-top-left-radius: 90px;
+}
+.div_leftside{
+    margin-top: 380px;
+}
+.section_right{
+    margin-left: 10px;
+    margin-top: -20px;
+}
+.p2_sec2{
+    font-size: 14px;
+    color: #F55C0F;
+}
+.input_field1{
+    width: 150px;
+   border: none;
+       background-color: rgb(69, 68, 68);
+       height: 40px;
+}
+.input_field1:hover{
+    color: #F55C0F;
+    border: 1px solid #F55C0F;
+}
+.lable_1{
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+.input_field2{
+    width: 327px;
+          height: 40px;
+    background-color: rgb(69, 68, 68);
+}
+.input_field2:hover{
+       color: #F55C0F;
+    border: 1px solid #F55C0F;
+}
+
+.btn_signUP{
+    background-color: #F55C0F;
+    color: white;
+}
+.btn_signUP:hover{
+    border: 1px solid #F5860F;
+    color: #F5860F;
+}
+.p_last{
+    font-size: 14px;
+    margin-left: 60px;
+}
+.a_login{
+    color: #F55C0F;
+    margin-top: -2px;
+    text-decoration: none;
+}
+.a_login:hover{
+    text-decoration: underline white;
+}
+.p_headphone{
+    margin-left: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
